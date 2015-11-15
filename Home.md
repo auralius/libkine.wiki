@@ -6,7 +6,7 @@ Looking into several existing literatures on Puma Robot, the proposed model para
 
 In libkine, we follow Armstrong model as described in [2].
 
-`
+```
 a   alpha     d   theta
 ------------------------
 0    0        0    0
@@ -15,17 +15,18 @@ a2   0        d3   0
 a3    M_PI_2   d4   0
 0    -M_PI_2  0    0
 0    M_PI_2   0    0
-`
+```
 
 where
 
-`
+```
 d2 = 243.5 / 1000.0
 d3 = -93.4 / 1000.0
 a2 = 431.8 / 1000.0
 a3 = -20.3 / 1000.0
 d4 = 433.1 / 1000.0
-`
+```
+
 All units used here are in meters.
 
 [1] Corke, P. I., & Armstrong-Helouvry, B. (1994). A search for consensus among model parameters reported for the PUMA\n560 robot. Proceedings of the 1994 IEEE International Conference on Robotics and Automation, 1608–1613. http://doi.org/10.1109/ROBOT.1994.351360
