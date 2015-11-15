@@ -1,6 +1,9 @@
-Welcome to the libkine wiki!
+# Welcome to the libkine wiki!
 
-# Puma Robot
+
+# Examples
+
+### Puma Robot
 
 Looking into several existing literatures on Puma Robot, the proposed model parameters vary from one literature to another literature. A very interesting work has been done by Corke et al [1] to investigate several reported model parameters of a Puma robot.
 
