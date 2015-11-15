@@ -12,7 +12,7 @@ a   alpha     d   theta
 0    0        0    0
 0    -M_PI_2  d2   0
 a2   0        d3   0
-a3    M_PI_2   d4   0
+a3   M_PI_2   d4   0
 0    -M_PI_2  0    0
 0    M_PI_2   0    0
 ```
@@ -28,6 +28,8 @@ d4 = 433.1 / 1000.0
 ```
 
 All units used here are in meters.
+
+However, a 3D model of Puma robot was found in the this [https://grabcad.com/library/robot-puma-560/files](link). The numerical data of the parameters above are then modified to follow the available 3D model. Nevertheless, the differences are considerably small.
 
 [1] Corke, P. I., & Armstrong-Helouvry, B. (1994). A search for consensus among model parameters reported for the PUMA\n560 robot. Proceedings of the 1994 IEEE International Conference on Robotics and Automation, 1608–1613. http://doi.org/10.1109/ROBOT.1994.351360
 
