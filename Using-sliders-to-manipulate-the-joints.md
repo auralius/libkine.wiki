@@ -1,8 +1,8 @@
+```c++
 #include "Robot.h"
 #include "Graphic.h"
 #include "JointSliders.h"
 
-```c++
 int main(int argc, char **argv) {
 
     //Robot puma;
