@@ -1,3 +1,4 @@
+```c++
 #include "Robot.h"
 #include "Graphic.h"
 
@@ -62,3 +63,4 @@ int main(int argc, char **argv) {
     running = 0;
     pthread_join(thread, NULL);
 }
+```
