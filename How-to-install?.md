@@ -4,4 +4,4 @@
 4. create directory: mkdir build
 5. go inside build, type: cmake ..
 6. type: make
-7. run: ./libkine ../model/puma/puma.csv
+7. run: ./demo1 ../model/puma/puma.csv
