@@ -2,7 +2,9 @@
 
 # Screenshot 
 
-![Puma robot](https://github.com/auralius/libkine/blob/master/sshot.png)
+![Puma robot](https://github.com/auralius/libkine/blob/master/sshot.png)  
+
+![Puma robot](https://github.com/auralius/libkine/blob/master/sshot2.png)
 
 # Examples
 
