@@ -11,7 +11,8 @@ int main(int argc, char **argv) {
 
     JointSliders js(&robot);
 
-    Graphic G(&robot, "MyRobot");
+    Graphic G("MyRobot");
+    G.AddRobot(&robot);
     G.SetGraphicScaling(0.15);
     G.SetOpacity(1);
     G.Run();  // Blocks here until VTK GUI is closed
