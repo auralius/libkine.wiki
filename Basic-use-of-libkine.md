@@ -55,7 +55,8 @@ int main(int argc, char **argv) {
     pthread_t thread;
     int ret = pthread_create(&thread, NULL, simulation, (void *)&puma);
 
-    Graphic G(&puma, "Puma");
+    Graphic G("Puma");
+    G.AddRobot(&puma);
     G.SetGraphicScaling(0.15);
     G.SetOpacity(1);
     G.Run();  // Blocks here until VTK GUI is closed
