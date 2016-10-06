@@ -22,3 +22,5 @@ int main(int argc, char **argv) {
     js.End();
 }
 ```
+
+JointSliders takes vector of Robot as input parameter to allow multiple robots to be used. If we have only one, robot, that this vector contains only one Robot.
