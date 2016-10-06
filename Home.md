@@ -67,7 +67,4 @@ d6 = 53.34 / 1000.0;
 
 [2] Armstrong, B., Khatib, O., & Burdick, J. (1986). The explicit dynamic model and inertial parameters of the PUMA 560 arm. Proceedings. 1986 IEEE International Conference on Robotics and Automation, 3, 510–518. http://doi.org/10.1109/ROBOT.1986.1087644
 
-# Using the Libraries
-
-More works are still necessary to separate the libkine into a shared library. For the moment, all files are put together with the main and are the compiled along the main file.
 
