@@ -9,7 +9,9 @@ int main(int argc, char **argv) {
     Robot robot(argv[1]);
     robot.SetLogFileName("MyRobot.log");
 
-    JointSliders js(&robot);
+    vector<Robot *> robots;
+    robots.push_back(&robot);
+    JointSliders js(&robots);
 
     Graphic G("MyRobot");
     G.AddRobot(&robot);
