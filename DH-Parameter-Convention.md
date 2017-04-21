@@ -1,2 +1,1 @@
-There are several convention on how to define the DH-parameter of a robot. Compring http://planning.cs.uiuc.edu/node111.html to https://www.cs.duke.edu/brd/Teaching/Bio/asmb/current/Papers/chap3-forward-kinematics.pdf, we can see both use different convention. libkine use the first the convention that is defined in https://www.cs.duke.edu/brd/Teaching/Bio/asmb/current/Papers/chap3-forward-kinematics.pdf.
-
+There are two conventions on how to define the DH-parameter of a robot. Comparing http://planning.cs.uiuc.edu/node111.html to https://www.cs.duke.edu/brd/Teaching/Bio/asmb/current/Papers/chap3-forward-kinematics.pdf, we can see both use different convention. libkine use the first the convention that is also called the modified DH-parameters.
